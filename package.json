@@ -1,0 +1,49 @@
+{
+	"name": "titelia",
+	"version": "0.0.1",
+	"description": "Which funds hold a listed company, and what a fund holds. Official zero-dependency client for the titelia API.",
+	"keywords": [
+		"funds",
+		"holdings",
+		"isin",
+		"n-port",
+		"sec",
+		"etf",
+		"portfolio",
+		"shareholders",
+		"open-data"
+	],
+	"homepage": "https://github.com/titelia/api#readme",
+	"bugs": {
+		"url": "https://github.com/titelia/api/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/titelia/api.git"
+	},
+	"license": "MIT",
+	"author": "Florian Mousseau",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./index.d.ts",
+			"default": "./index.js"
+		}
+	},
+	"main": "./index.js",
+	"types": "./index.d.ts",
+	"files": [
+		"index.js",
+		"index.d.ts",
+		"openapi.json",
+		"README.md",
+		"LICENSE"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"sideEffects": false,
+	"scripts": {
+		"test": "node --test test/*.test.js"
+	}
+}
